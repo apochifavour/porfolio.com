@@ -577,3 +577,40 @@ footer {
     content: none !important;
     display: none !important;
 }
+
+/* PERFECT GOLD FRAME — MATCH PROFILE IMAGE SIZE */
+.hero-image {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+}
+
+.hero-image::before {
+    display: none !important;
+    content: none !important;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid var(--gold) !important;
+    border-radius: 4px;
+    box-sizing: border-box;
+    outline: none;
+    box-shadow: none;
+}
+
+@media (max-width: 768px) {
+    .hero-image img {
+        height: 370px;
+    }
+}
+
+@media (max-width: 420px) {
+    .hero-image img {
+        height: 320px;
+    }
+}
