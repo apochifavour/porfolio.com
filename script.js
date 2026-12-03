@@ -18,10 +18,10 @@ if (yearElement) {
 const typingText = document.getElementById("typing-text");
 
 const roles = [
-    "Software Developer",
-    "Python Developer",
-    "Web Developer",
-    "AI Enthusiast"
+    "Aspiring Software Developer",
+    "Python Programmer",
+    "Web Development Learner",
+    "Building Digital Experiences"
 ];
 
 let roleIndex = 0;
